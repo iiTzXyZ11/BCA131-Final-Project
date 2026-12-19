@@ -1,0 +1,6 @@
+{
+  "name": "3D Linear Power Supply Simulator",
+  "description": "Interactive 3D simulation of a 230 V AC to 12 V DC regulated power supply circuit using a step-down transformer, 4x 1N4007 bridge rectifier, filter capacitors, LM7812 regulator, and 12 V incandescent bulb load.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
